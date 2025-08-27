@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <div>
+        <div>
+
+            <h1 style="text-align: center;">Application Generator</h1>
+        </div>
+
+        <div>
+            <h3>Application Type</h3>
+            <select class="form-select" aria-label="Default select example" id="app">
+  <option selected>Open this select menu</option>
+  <option value="fee concassion">Fee concassion</option>
+  <option value="sick leave">sick leave</option>
+  <option value="picnic leave">picnic leave</option>
+</select>
+        </div>
+            <h3>Your Name</h3>
+            <div class="mb-3">
+
+  <input type="text" class="form-control" id="name" placeholder="Enter your Name">
+</div>
+</div>
+
+       <div>
+        <h3>Recipent (e.g, principal, Manager)</h3>
+            <div class="mb-3">
+
+  <input type="text" class="form-control" id="Recipent" placeholder="Enter your Recipent Name">
+</div>
+       </div>
+       
+           <div>
+             <h3>Subject</h3>
+            <div class="mb-3">
+
+  <input type="text" class="form-control" id="subject" placeholder="Enter your Subject">
+</div>
+
+    <div class="mb-3">
+  <h3>Reason/Details</h3>
+  <textarea class="form-control" id="reason" rows="3" placeholder="Write Reason or details"></textarea>
+</div>
+           </div>
+           <div>
+            <h3>Date</h3>
+              <div class="mb-3">
+
+  <input type="date" class="form-control" id="date" >  
+</div>
+<div class="d-grid gap-2">
+  <button onclick="genapp()" class="btn btn-primary" type="button ">Generate Application</button>
+</div>
+           </div>
+
+     <h3>Generated Application</h3>
+
+     <div id="output"></div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
